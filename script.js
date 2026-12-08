@@ -11,14 +11,16 @@
    ===================================================================== */
 const CONFIG = {
   intro: {
-    text: 'Some moments\ndeserve a song.',
+    text: 'Happy Bday My Rasgulla🫦!',
     song: 'assets/audio/background.mp3'
   },
   sections: [
     { image: 'assets/images/image1.jpg', song: 'assets/audio/song1.mp3', text: 'I love you\nforever\nand ever!' },
     { image: 'assets/images/image2.jpg', song: 'assets/audio/song2.mp3', text: 'where it\nall began' },
     { image: 'assets/images/image3.jpg', song: 'assets/audio/song3.mp3', text: '' },
-    { image: 'assets/images/image4.jpg', song: 'assets/audio/song4.mp3', text: 'and still\ncounting' }
+    { image: 'assets/images/image4.jpg', song: 'assets/audio/song4.mp3', text: 'and still\ncounting' },
+     { image: 'assets/images/image5.jpg', song: 'assets/audio/song5.mp3', text: 'and still\ncounting' },
+     { image: 'assets/images/image6.jpg', song: 'assets/audio/song6.mp3', text: 'and still\ncounting' }
   ],
 
   direction: 'up',   // 'up': frames follow your finger.  'down': frames fall as in the video
