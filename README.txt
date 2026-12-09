@@ -15,7 +15,7 @@ PUT IT ON GITHUB
      so index.html is at the top level of the repository. Commit.
   3. Settings > Pages > Source: "Deploy from a branch",
      branch: main, folder: / (root). Save.
-  4. After a few minutes open https://YOUR-USERNAME.github.io/REPOSITORY/
+  4. After a few minutes open https://pra6haa.github.io/bday/
   Later, to change photos or songs, upload files with the same names
   into assets/images or assets/audio and commit.
   The web upload limit is 25 MB per file.
