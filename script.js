@@ -11,17 +11,18 @@
    ===================================================================== */
 const CONFIG = {
   intro: {
-    text: 'Happy Bday My Rasgulla🫦!',
+    text: 'Our second birthday together! ❤️\nMay God bless us to stay together forever. I want to see you happy always, and I promise to make you the happiest person for a lifetime.\nThe best thing that has ever happened in my life is YOU! 🥹❤️\nYoure my last 7 minutes and you make me feel special every single day.\nYoure my perfect love, and Ill love you foreverrrrr chellooooooooooo😽🫶🏻!\n\nHappiest Birthday my darling! ❤️🎂',
     song: 'assets/audio/background.mp3'
   },
   sections: [
-    { image: 'assets/images/image1.jpg', song: 'assets/audio/song1.mp3', text: 'I love you\nforever\nand ever!' },
-    { image: 'assets/images/image2.jpg', song: 'assets/audio/song2.mp3', text: 'where it\nall began' },
-    { image: 'assets/images/image3.jpg', song: 'assets/audio/song3.mp3', text: 'I love you\nforever\nand ever!' },
-    { image: 'assets/images/image4.jpg', song: 'assets/audio/song4.mp3', text: 'where it\nall began' },
-     { image: 'assets/images/image5.jpg', song: 'assets/audio/song5.mp3', text: 'and still\ncounting' },
-     { image: 'assets/images/image6.jpg', song: 'assets/audio/song6.mp3', text: 'and still\ncounting' },
-     { image: 'assets/images/image7.jpg', song: 'assets/audio/song7.mp3', text: 'and still\ncounting' }
+    { image: 'assets/images/image1.jpg', song: 'assets/audio/song1.mp3', text: 'where it\nall began😽' },
+    { image: 'assets/images/image2.jpg', song: 'assets/audio/song2.mp3', text: 'Your smile,\nMy sunshine☀️' },
+    { image: 'assets/images/image3.jpg', song: 'assets/audio/song3.mp3', text: 'You are my\nBlessing🫂' },
+    { image: 'assets/images/image4.jpg', song: 'assets/audio/song4.mp3', text: 'Your Happiness\nMy prayer🤲🏻' },
+     { image: 'assets/images/image5.jpg', song: 'assets/audio/song5.mp3', text: 'Lifetime\nisnt enough🧚🏼‍♀️' },
+     { image: 'assets/images/image6.jpg', song: 'assets/audio/song6.mp3', text: 'The\nSweetest part✨' },
+     { image: 'assets/images/image7.jpg', song: 'assets/audio/song7.mp3', text: 'I love you\nforever\nand ever!♾️' },
+     { image: 'assets/images/image8.jpg', song: 'assets/audio/song8.mp3', text: 'and still\ncounting...' }
   ],
 
   direction: 'up',   // 'up': frames follow your finger.  'down': frames fall as in the video
